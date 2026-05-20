@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SpinnerColores</string>
+    <string name="selecciona_color">Selecciona un color</string>
+    <string name="escribe_aqui">Escribe aquí</string>
+</resources>
